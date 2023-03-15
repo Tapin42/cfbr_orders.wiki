@@ -2,7 +2,7 @@
 
 During CFB Risk 3.0, we had a good deal of success deploying this codebase with www.pythonanywhere.com.  We don't have any connection to the site aside from being satisfied customers, so if you've found a different/better/less-expensive way to deploy: Please let us know!  We'd love to provide multiple options for folks looking to take their orders sites live.  And as always: If you find a problem with this page, either edit it to correct/update the information, or drop an Issue to let us know what needs to be changed.
 
-# tl;dr steps:
+# tl;dr steps
 
 1. Obtain a domain name (outside the scope of this guide)
 1. Create an account at www.pythonanywhere.com and pay for at least the "Hacker" level
